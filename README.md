@@ -1,4 +1,36 @@
 
+       FILE ORGANIZER REPORT
+
+Total files relocated: 5
+Total files skipped: 0
+Total errors: 0
+
+File organization completed!
+```
+
+
+
+9. Error Handling
+
+The application uses exception handling to manage:
+
+- Permission errors.
+- File system errors.
+- Duplicate destination filenames.
+
+Existing destination files are skipped to prevent accidental overwriting.
+
+ 10. Expected Outcome
+
+A functional Python automation utility that organizes files into appropriate folders based on their extensions and provides an execution summary.
+
+ 11. Internship Details
+
+Program: Datheon Python Programming Internship
+
+Project: Task 3 – Automated File Organizer & Cleanup Utility
+
+Language: Python
  Hangman Word Guessing Game
 
 Project Overview
