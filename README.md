@@ -1,79 +1,4 @@
-Project Overview
-
-This project is a simple rule-based chatbot developed using Python. It interacts with users through the terminal by identifying keywords and matching user questions with predefined responses.
-
-The chatbot uses regular expressions to recognize user intentions and provides answers to common questions about business hours, products, services, pricing, and frequently asked questions (FAQs).
-
-Features
-
-Displays a welcome message.
-
-Recognizes greetings such as Hello, Hi, and Hey.
-
-Identifies user intentions using keywords.
-
-Uses regular expressions (re) to recognize patterns.
-
-Answers questions about:
-
-Business hours
-
-Products
-
-Services
-
-Pricing
-
-Contact information
-
-Office location
-
-Provides answers to FAQs about delivery, payment, returns, and customer support.
-
-Displays fallback responses for unrecognized questions.
-
-Allows users to exit using bye, exit, or quit.
-
-Technologies Used
-
-Python
-
-Regular Expressions (re)
-
-JSON (json)
-
-Project Structure
-
-Task_4_Chatbot/
-│
-├── chatbot.py
-└── README.md
-
-How to Run the Project
-
-Step 1: Install Python
-
-Ensure Python is installed on your system.
-
-Step 2: Open the Project
-
-Open the Task_4_Chatbot folder in Visual Studio Code.
-
-Step 3: Run the Program
-
-Open the terminal and execute:
-
-python chatbot.py
-
-Step 4: Interact with the Chatbot
-
-Enter your questions in the terminal and receive automated responses.
-
-Sample Interaction
-
-======================================
        WELCOME TO PYTHON CHATBOT
-======================================
 
 Hello! I am your virtual assistant.
 Ask me about business hours, products, services and FAQs.
@@ -112,3 +37,90 @@ How to build a simple interactive terminal-based chatbot.
 Conclusion
 
 This project demonstrates the development of a basic rule-based chatbot using Python. It provides automated responses to predefined user queries and demonstrates fundamental concepts of Python programming, pattern recognition, and user interaction.
+
+       FILE ORGANIZER REPORT
+
+Total files relocated: 5
+Total files skipped: 0
+Total errors: 0
+
+File organization completed!
+```
+
+
+
+9. Error Handling
+
+The application uses exception handling to manage:
+
+- Permission errors.
+- File system errors.
+- Duplicate destination filenames.
+
+Existing destination files are skipped to prevent accidental overwriting.
+
+ 10. Expected Outcome
+
+A functional Python automation utility that organizes files into appropriate folders based on their extensions and provides an execution summary.
+
+ 11. Internship Details
+
+Program: Datheon Python Programming Internship
+
+Project: Task 3 – Automated File Organizer & Cleanup Utility
+
+Language: Python
+ Hangman Word Guessing Game
+
+Project Overview
+This project is a terminal-based Hangman word guessing game developed using Python as part of the Datheon Python Programming Internship.
+
+The player must guess a randomly selected hidden word by entering one letter at a time. The player gets a maximum of six incorrect attempts.
+
+ Features
+-Random word selection.
+- Hidden letters displayed as underscores.
+- Interactive letter guessing.
+- ASCII Hangman gallows that updates after incorrect guesses.
+- Tracks previously guessed letters.
+- Prevents duplicate guesses from reducing attempts.
+- Displays winning and losing messages.
+
+ Technologies Used
+- Python 3.14
+- Random module
+- VS Code
+
+ Project Structure
+
+```text
+Task_1_Hangman/
+│
+├── hangman.py
+└── README.md
+```
+
+ How to Run the Project
+
+1. Install Python 3.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Execute:
+
+```bash
+python hangman.py
+```
+
+ Game Rules
+1. The computer selects a random word.
+2. The player guesses one letter at a time.
+3. Correct guesses reveal matching letters.
+4. Incorrect guesses update the Hangman drawing.
+5. The player loses after six incorrect guesses.
+6. The player wins by guessing all letters correctly.
+
+ Expected Outcome
+An interactive terminal-based Hangman game with progressive ASCII gallows and input validation.
+
+ Internship
+Datheon Python Programming Internship
