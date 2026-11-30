@@ -1,3 +1,42 @@
+       WELCOME TO PYTHON CHATBOT
+
+Hello! I am your virtual assistant.
+Ask me about business hours, products, services and FAQs.
+
+You: Hello
+Bot: Hello! How can I help you?
+
+You: What are your business hours?
+Bot: Our business hours are Monday to Saturday, 9 AM to 6 PM.
+
+You: How long is delivery?
+Bot: Delivery usually takes 3 to 5 business days.
+
+You: Thank you
+Bot: You're welcome! Happy to help.
+
+You: bye
+Bot: Goodbye! Have a nice day!
+
+Learning Outcomes
+
+Through this project, I learned:
+
+How to create functions in Python.
+
+How to use dictionaries to store predefined responses.
+
+How to use regular expressions for keyword and pattern matching.
+
+How to implement loops and conditional statements.
+
+How to handle unknown user inputs.
+
+How to build a simple interactive terminal-based chatbot.
+
+Conclusion
+
+This project demonstrates the development of a basic rule-based chatbot using Python. It provides automated responses to predefined user queries and demonstrates fundamental concepts of Python programming, pattern recognition, and user interaction.
 
        FILE ORGANIZER REPORT
 
